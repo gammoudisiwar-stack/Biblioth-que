@@ -1,0 +1,23 @@
+{% extends 'library/base.html' %}
+
+{% block title %}Liste des livres{% endblock %}
+
+{% block content %}
+<h1>Liste des livres</h1>
+<div class="row">
+    {% for book in books %}
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            {% if book.cover %}
+                <img src="{{ book.cover.url }}" class="card-img-top" alt="{{ book.title }}">
+            {% endif %}
+            <div class="card-body">
+                <h5 class="card-title">{{ book.title }}</h5>
+                <p class="card-text">Auteur: {{ book.author }}</p>
+                <a href="{% url 'book_detail' book.pk %}" class="btn btn-primary">Voir détails</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

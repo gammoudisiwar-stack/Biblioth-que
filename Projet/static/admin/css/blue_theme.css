@@ -1,0 +1,164 @@
+/* Thème Bleu Moderne - Bibliothèque */
+
+:root {
+    --primary-color: #2563eb;        /* Bleu moderne */
+    --secondary-color: #60a5fa;      /* Bleu clair */
+    --accent-color: #3b82f6;         /* Bleu vif */
+    --dark-accent: #1d4ed8;          /* Bleu foncé */
+    --light-bg: #f8fafc;             /* Fond très léger */
+    --success-color: #10b981;        /* Vert succès */
+    --warning-color: #f59e0b;        /* Orange attention */
+}
+
+/* En-tête principal */
+#header {
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%) !important;
+    border-bottom: 3px solid #1d4ed8 !important;
+    box-shadow: 0 2px 10px rgba(37, 99, 235, 0.2) !important;
+}
+
+#branding h1 {
+    color: white !important;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    font-weight: 600 !important;
+    font-size: 1.8rem !important;
+}
+
+#branding h1 a:link, #branding h1 a:visited {
+    color: white !important;
+    text-decoration: none !important;
+}
+
+/* Navigation */
+#header a:link, #header a:visited {
+    color: white !important;
+}
+
+#header a:focus, #header a:hover {
+    color: #dbeafe !important;
+    transition: color 0.3s ease !important;
+}
+
+/* Modules et sections */
+.module h2, .module caption, .inline-group h2 {
+    background: linear-gradient(90deg, #2563eb, #3b82f6) !important;
+    color: white !important;
+    border-radius: 6px 6px 0 0 !important;
+    padding: 12px 15px !important;
+    font-weight: 500 !important;
+}
+
+/* Boutons modernes */
+.submit-row input, .button, input[type=submit], input[type=button], button {
+    background: linear-gradient(135deg, #2563eb, #3b82f6) !important;
+    border: none !important;
+    color: white !important;
+    padding: 10px 20px !important;
+    border-radius: 6px !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2) !important;
+}
+
+.button:hover, input[type=submit]:hover, input[type=button]:hover, button:hover {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 8px rgba(37, 99, 235, 0.3) !important;
+}
+
+/* Liens */
+a:link, a:visited {
+    color: #2563eb !important;
+    transition: color 0.3s ease !important;
+}
+
+a:focus, a:hover {
+    color: #1d4ed8 !important;
+}
+
+/* Tableaux */
+table thead th {
+    background: linear-gradient(90deg, #2563eb, #3b82f6) !important;
+    color: white !important;
+    font-weight: 500 !important;
+    padding: 12px !important;
+}
+
+.row1 {
+    background: #f8fafc !important;
+}
+
+.row2 {
+    background: #f1f5f9 !important;
+}
+
+/* Breadcrumbs */
+div.breadcrumbs {
+    background: #f8fafc !important;
+    color: #475569 !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    padding: 12px 20px !important;
+}
+
+div.breadcrumbs a {
+    color: #2563eb !important;
+}
+
+/* Champs de formulaire */
+input, select, textarea {
+    border: 2px solid #e2e8f0 !important;
+    border-radius: 6px !important;
+    padding: 8px 12px !important;
+    transition: border-color 0.3s ease !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2563eb !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1) !important;
+}
+
+/* Checkboxes et radios */
+input[type="checkbox"]:checked, input[type="radio"]:checked {
+    accent-color: #2563eb !important;
+}
+
+/* Messages */
+.messagelist .success {
+    background: #dcfce7 !important;
+    border-left: 4px solid #10b981 !important;
+    color: #065f46 !important;
+}
+
+.messagelist .warning {
+    background: #fef3c7 !important;
+    border-left: 4px solid #f59e0b !important;
+    color: #92400e !important;
+}
+
+.messagelist .error {
+    background: #fee2e2 !important;
+    border-left: 4px solid #ef4444 !important;
+    color: #991b1b !important;
+}
+
+/* Sidebar */
+#changelist-sidebar {
+    background: #f8fafc !important;
+    border-left: 1px solid #e2e8f0 !important;
+}
+
+#changelist-sidebar h2 {
+    background: #2563eb !important;
+    color: white !important;
+    margin: 0 !important;
+    padding: 10px 15px !important;
+}
+
+/* Cards modernes */
+.module {
+    border-radius: 8px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+    border: 1px solid #e2e8f0 !important;
+    overflow: hidden !important;
+}

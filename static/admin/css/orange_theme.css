@@ -1,0 +1,104 @@
+/* Thème Orange Énergique - Bibliothèque */
+
+:root {
+    --primary-color: #ea580c;        /* Orange vif */
+    --secondary-color: #fb923c;      /* Orange clair */
+    --accent-color: #f97316;         /* Orange moyen */
+    --dark-accent: #c2410c;          /* Orange foncé */
+    --light-bg: #fff7ed;             /* Fond orange très léger */
+}
+
+/* En-tête principal */
+#header {
+    background: linear-gradient(135deg, #ea580c 0%, #f97316 100%) !important;
+    border-bottom: 3px solid #c2410c !important;
+    box-shadow: 0 2px 10px rgba(234, 88, 12, 0.2) !important;
+}
+
+#branding h1 {
+    color: white !important;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    font-weight: 600 !important;
+}
+
+#branding h1 a:link, #branding h1 a:visited {
+    color: white !important;
+}
+
+/* Navigation */
+#header a:link, #header a:visited {
+    color: white !important;
+}
+
+#header a:focus, #header a:hover {
+    color: #fed7aa !important;
+    transition: color 0.3s ease !important;
+}
+
+/* Modules */
+.module h2, .module caption, .inline-group h2 {
+    background: linear-gradient(90deg, #ea580c, #f97316) !important;
+    color: white !important;
+    border-radius: 6px 6px 0 0 !important;
+    padding: 12px 15px !important;
+}
+
+/* Boutons */
+.submit-row input, .button, input[type=submit], input[type=button], button {
+    background: linear-gradient(135deg, #ea580c, #f97316) !important;
+    border: none !important;
+    color: white !important;
+    padding: 10px 20px !important;
+    border-radius: 6px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 4px rgba(234, 88, 12, 0.2) !important;
+}
+
+.button:hover, input[type=submit]:hover, input[type=button]:hover, button:hover {
+    background: linear-gradient(135deg, #c2410c, #ea580c) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Liens */
+a:link, a:visited {
+    color: #ea580c !important;
+}
+
+a:focus, a:hover {
+    color: #c2410c !important;
+}
+
+/* Tableaux */
+table thead th {
+    background: linear-gradient(90deg, #ea580c, #f97316) !important;
+    color: white !important;
+}
+
+.row1 {
+    background: #fff7ed !important;
+}
+
+.row2 {
+    background: #ffedd5 !important;
+}
+
+/* Breadcrumbs */
+div.breadcrumbs {
+    background: #fff7ed !important;
+    color: #374151 !important;
+}
+
+div.breadcrumbs a {
+    color: #ea580c !important;
+}
+
+/* Champs de formulaire */
+input:focus, select:focus, textarea:focus {
+    border-color: #ea580c !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1) !important;
+}
+
+input[type="checkbox"]:checked, input[type="radio"]:checked {
+    accent-color: #ea580c !important;
+}

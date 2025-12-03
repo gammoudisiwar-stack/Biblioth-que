@@ -1,0 +1,94 @@
+{% extends "admin/base_site.html" %}
+{% load i18n %}
+
+{% block breadcrumbs %}<div class="breadcrumbs"><a href="{% url 'admin:index' %}">Accueil</a></div>{% endblock %}
+
+{% block content %}
+
+<div class="logout-container">
+    <div class="logout-card">
+        <h1 class="logout-title">Merci d'avoir passé du temps sur notre site aujourd'hui.</h1>
+        <p class="logout-message">Vous avez été déconnecté avec succès.</p>
+        
+        <div class="logout-actions">
+            <a href="{% url 'admin:index' %}" class="logout-btn primary">
+                Se reconnecter
+            </a>
+            <a href="/" class="logout-btn secondary">
+                Aller au site
+            </a>
+        </div>
+    </div>
+</div>
+
+<style>
+.logout-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    padding: 40px 20px;
+}
+
+.logout-card {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+.logout-title {
+    color: #000000 !important;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.logout-message {
+    color: #000000 !important;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.logout-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.logout-btn {
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.logout-btn.primary {
+    background: linear-gradient(135deg, #ec4899, #f472b6) !important;
+    color: white !important;
+}
+
+.logout-btn.primary:hover {
+    background: linear-gradient(135deg, #db2777, #ec4899) !important;
+    transform: translateY(-1px);
+}
+
+.logout-btn.secondary {
+    background: white !important;
+    color: #ec4899 !important;
+    border: 2px solid #ec4899;
+}
+
+.logout-btn.secondary:hover {
+    background: #ec4899 !important;
+    color: white !important;
+}
+</style>
+
+{% endblock %}

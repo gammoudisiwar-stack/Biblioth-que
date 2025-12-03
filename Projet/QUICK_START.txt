@@ -1,0 +1,118 @@
+╔════════════════════════════════════════════════════════════════╗
+║          GUIDE RAPIDE - PROJET BIBLIOTHÈQUE DJANGO             ║
+╚════════════════════════════════════════════════════════════════╝
+
+📌 COMMANDES ESSENTIELLES POUR DÉMARRER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 CONFIGURATION INITIALE (Une seule fois)
+─────────────────────────────────────────────────────────────────
+
+1️⃣ Installer Django et Pillow:
+   pip install django pillow
+
+2️⃣ Créer les migrations:
+   python manage.py makemigrations
+
+3️⃣ Appliquer les migrations:
+   python manage.py migrate
+
+4️⃣ Créer un superutilisateur:
+   python manage.py createsuperuser
+   (Username: admin, Password: admin123)
+
+🚀 LANCER LE PROJET (Chaque fois)
+─────────────────────────────────────────────────────────────────
+
+▶️  Démarrer le serveur:
+    python manage.py runserver
+
+🌐 ACCÈS À L'APPLICATION
+─────────────────────────────────────────────────────────────────
+
+🏠 Site principal:     http://127.0.0.1:8000/
+👨‍💼 Interface Admin:     http://127.0.0.1:8000/admin/
+   Login: admin / admin123
+
+⏹️  ARRÊTER LE SERVEUR
+─────────────────────────────────────────────────────────────────
+
+   Appuyez sur: Ctrl + C
+
+🔄 COMMANDES UTILES
+─────────────────────────────────────────────────────────────────
+
+📊 Vérifier le projet:
+   python manage.py check
+
+🐚 Accéder au shell Django:
+   python manage.py shell
+
+📝 Créer un livre (dans le shell):
+   from library.models import Book
+   Book.objects.create(
+       title="Titre du livre",
+       author="Nom de l'auteur",
+       description="Description",
+       price=15.99,
+       isbn="9781234567890"
+   )
+
+📚 Voir tous les livres:
+   Book.objects.all()
+
+🔍 Chercher un livre:
+   Book.objects.filter(author="Nom")
+
+🗑️  Supprimer la base de données:
+   del db.sqlite3
+   python manage.py migrate
+
+💾 SCRIPT AUTOMATIQUE
+─────────────────────────────────────────────────────────────────
+
+   Double-cliquer sur: start_project.bat
+   (Configure automatiquement tout le projet)
+
+📖 DOCUMENTATION COMPLÈTE
+─────────────────────────────────────────────────────────────────
+
+   📄 COMMANDES_PROJET.md - Guide complet avec 27 commandes
+   📄 README.md - Documentation du projet
+
+🆘 PROBLÈMES COURANTS
+─────────────────────────────────────────────────────────────────
+
+❌ Port déjà utilisé:
+   python manage.py runserver 8080
+
+❌ Module 'library' non trouvé:
+   Vérifier INSTALLED_APPS dans settings.py
+
+❌ Erreur de migration:
+   python manage.py migrate --run-syncdb
+
+📱 STRUCTURE DU MODÈLE BOOK
+─────────────────────────────────────────────────────────────────
+
+   • title       - Titre du livre
+   • author      - Auteur
+   • description - Description
+   • cover       - Image de couverture (optionnel)
+   • price       - Prix (décimal)
+   • isbn        - ISBN unique (13 caractères)
+
+✅ CHECKLIST DE DÉMARRAGE
+─────────────────────────────────────────────────────────────────
+
+   [ ] pip install django pillow
+   [ ] python manage.py makemigrations
+   [ ] python manage.py migrate
+   [ ] python manage.py createsuperuser
+   [ ] python manage.py runserver
+   [ ] Ouvrir http://127.0.0.1:8000/admin/
+   [ ] Ajouter des livres via l'admin
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Conseil: Commencez par exécuter "start_project.bat" !
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

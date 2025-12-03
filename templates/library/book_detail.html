@@ -1,0 +1,21 @@
+{% extends 'library/base.html' %}
+
+{% block title %}{{ book.title }}{% endblock %}
+
+{% block content %}
+<h1>{{ book.title }}</h1>
+{% if book.cover %}
+    <img src="{{ book.cover.url }}" alt="{{ book.title }}" class="img-fluid mb-3">
+{% endif %}
+<p><strong>Auteur:</strong> {{ book.author }}</p>
+<p><strong>Description:</strong> {{ book.description }}</p>
+<p><strong>Prix:</strong> {{ book.price }} €</p>
+<p><strong>ISBN:</strong> {{ book.isbn }}</p>
+<div class="mt-4">
+    <a href="#" class="btn btn-success">Acheter</a>
+    <a href="{% url 'book_list' %}" class="btn btn-secondary">Retour à la liste</a>
+</div>
+{% endblock %}
+
+
+
