@@ -164,9 +164,12 @@ strong {
 
 /* Labels spécifiques pour les détails de livre */
 .book-label {
-    color: #374151 !important;
+    color: #631b1b !important;  /* Noir pur pour maximum de contraste */
     font-weight: 700 !important;
     font-size: 1.1em !important;
+    background-color: rgba(253, 244, 244, 0.9) !important;  /* Fond blanc semi-transparent */
+    padding: 2px 4px !important;
+    border-radius: 3px !important;
 }
 
 p {
