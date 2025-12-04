@@ -162,6 +162,13 @@ strong {
     font-weight: 600;
 }
 
+/* Labels spécifiques pour les détails de livre */
+.book-label {
+    color: #374151 !important;
+    font-weight: 700 !important;
+    font-size: 1.1em !important;
+}
+
 p {
     line-height: 1.6;
     margin-bottom: 12px;

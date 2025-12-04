@@ -7,10 +7,10 @@
 {% if book.cover %}
     <img src="{{ book.cover.url }}" alt="{{ book.title }}" class="img-fluid mb-3">
 {% endif %}
-<p><strong>Auteur:</strong> {{ book.author }}</p>
-<p><strong>Description:</strong> {{ book.description }}</p>
-<p><strong>Prix:</strong> {{ book.price }} €</p>
-<p><strong>ISBN:</strong> {{ book.isbn }}</p>
+<p><strong class="book-label">Auteur:</strong> {{ book.author }}</p>
+<p><strong class="book-label">Description:</strong> {{ book.description }}</p>
+<p><strong class="book-label">Prix:</strong> {{ book.price }} €</p>
+<p><strong class="book-label">ISBN:</strong> {{ book.isbn }}</p>
 <div class="mt-4">
     <div class="d-flex gap-2 flex-wrap">
         <a href="#" class="btn btn-success">
