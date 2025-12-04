@@ -16,6 +16,8 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
+from django.conf import settings
+from django.conf.urls.static import static
 
 # Personnalisation de l'interface d'administration
 admin.site.site_header = "Sdia_Girls_Library"
@@ -25,4 +27,4 @@ admin.site.index_title = "Bienvenue dans la Bibliothèque Sdia Girls"
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('library.urls')),
-]
+] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
