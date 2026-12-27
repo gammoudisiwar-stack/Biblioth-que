@@ -13,6 +13,12 @@
 <p><strong class="book-label">ISBN:</strong> {{ book.isbn }}</p>
 <div class="mt-4">
     <div class="d-flex gap-2 flex-wrap">
+        {% if perms.library.change_book %}
+        <a href="{% url 'library:book_update' book.pk %}" class="btn btn-warning">Modifier</a>
+        {% endif %}
+        {% if perms.library.delete_book %}
+        <a href="{% url 'library:book_delete' book.pk %}" class="btn btn-danger">Supprimer</a>
+        {% endif %}
         <a href="#" class="btn btn-success">
             <i class="fas fa-shopping-cart"></i> Acheter
         </a>

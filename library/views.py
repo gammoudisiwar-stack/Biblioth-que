@@ -1,6 +1,6 @@
 from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib.auth import login, logout
-from django.contrib.auth.decorators import login_required
+from django.contrib.auth.decorators import login_required, permission_required
 from django.contrib.auth.forms import AuthenticationForm
 from django.contrib import messages
 from .models import Book
@@ -36,6 +36,7 @@ def book_detail(request, pk):
     return render(request, 'library/book_detail.html', {'book': book})
 
 @login_required
+@permission_required('library.change_book', raise_exception=True)
 def book_update(request, pk):
     book = get_object_or_404(Book, pk=pk)
     if request.method == 'POST':
@@ -53,6 +54,7 @@ def book_update(request, pk):
     })
 
 @login_required
+@permission_required('library.delete_book', raise_exception=True)
 def book_delete(request, pk):
     book = get_object_or_404(Book, pk=pk)
     if request.method == 'POST':
